@@ -1,0 +1,224 @@
+{
+  "results": [
+    {
+      "label": "f1db-faithful/",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "f1db-faithful/drivers/max-verstappen/",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "f1db-faithful/races/2026-23-abu-dhabi/",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "f1db-faithful/search/",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "f1db-agent/",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "f1db-agent/drivers/max-verstappen/",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "f1db-agent/races/2026-23-abu-dhabi/",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "f1db-agent/search/",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "fastf1-faithful/",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "fastf1-faithful/api_reference/session.html",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "fastf1-faithful/gen_modules/examples_gallery/telemetry/plot_speed_traces.html",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "fastf1-faithful/search.html",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "fastf1-agent/",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "fastf1-agent/api_reference/session.html",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "fastf1-agent/gen_modules/examples_gallery/telemetry/plot_speed_traces.html",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "fastf1-agent/search.html",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "monaco-faithful/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 15,
+          "failure": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #7c4dff, background color: #000000, font size: 9.0pt (1"
+        },
+        {
+          "id": "label",
+          "impact": "critical",
+          "nodes": 1,
+          "failure": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute doe"
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": 1,
+          "failure": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+        }
+      ],
+      "count": 3,
+      "serious": 3,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "monaco-agent/",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "f1dash-faithful/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 7,
+          "failure": "Fix any of the following:\n  Element has insufficient color contrast of 4.12 (foreground color: #71717b, background color: #09090b, font size: 10.5pt ("
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": 4,
+          "failure": "Fix any of the following:\n  The link has insufficient color contrast of 1.28:1 with the surrounding text. (Minimum contrast is 3:1, link text: #2b7fff"
+        }
+      ],
+      "count": 2,
+      "serious": 2,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "f1dash-faithful/dashboard/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 151,
+          "failure": "Fix any of the following:\n  Element has insufficient color contrast of 4.12 (foreground color: #71717b, background color: #09090b, font size: 10.5pt ("
+        }
+      ],
+      "count": 1,
+      "serious": 1,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "f1dash-faithful/dashboard/settings/",
+      "violations": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 9,
+          "failure": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  ari"
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 14,
+          "failure": "Fix any of the following:\n  Element has insufficient color contrast of 4.12 (foreground color: #71717b, background color: #09090b, font size: 10.5pt ("
+        }
+      ],
+      "count": 2,
+      "serious": 2,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "f1dash-agent/",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "f1dash-agent/dashboard/",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    },
+    {
+      "label": "f1dash-agent/dashboard/settings/",
+      "violations": [],
+      "count": 0,
+      "serious": 0,
+      "mobile_overflow_px": 0
+    }
+  ]
+}

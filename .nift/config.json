@@ -1,0 +1,17 @@
+{
+  "config": {
+    "content-dir": "content/",
+    "content-ext": ".html",
+    "output-dir": "public/",
+    "output-ext": ".html",
+    "default-template": "templates/page.html",
+    "build-threads": 4,
+    "incremental-mode": "hybrid",
+    "minify-exts": []
+  },
+  "tasks": {
+    "build": "bash scripts/build.sh",
+    "extract": "python3 scripts/extract.py --html-dir upstream-html --mode agent",
+    "verify": "python3 scripts/verify.py"
+  }
+}

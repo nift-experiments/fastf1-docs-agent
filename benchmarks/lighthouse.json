@@ -1,0 +1,112 @@
+{
+  "results": [
+    {
+      "name": "f1db-faithful-_",
+      "url": "http://127.0.0.1:37145/",
+      "ok": true,
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100
+    },
+    {
+      "name": "f1db-faithful-_drivers_max_verstappen_",
+      "url": "http://127.0.0.1:37145/drivers/max-verstappen/",
+      "ok": true,
+      "performance": 100,
+      "accessibility": 98,
+      "best_practices": 100,
+      "seo": 100
+    },
+    {
+      "name": "f1db-agent-_",
+      "url": "http://127.0.0.1:46519/",
+      "ok": true,
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100
+    },
+    {
+      "name": "f1db-agent-_drivers_max_verstappen_",
+      "url": "http://127.0.0.1:46519/drivers/max-verstappen/",
+      "ok": true,
+      "performance": 100,
+      "accessibility": 98,
+      "best_practices": 100,
+      "seo": 100
+    },
+    {
+      "name": "fastf1-faithful-_",
+      "url": "http://127.0.0.1:35159/",
+      "ok": true,
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 92
+    },
+    {
+      "name": "fastf1-faithful-_api_reference_session_html",
+      "url": "http://127.0.0.1:35159/api_reference/session.html",
+      "ok": true,
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100
+    },
+    {
+      "name": "fastf1-agent-_",
+      "url": "http://127.0.0.1:38339/",
+      "ok": true,
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 92
+    },
+    {
+      "name": "fastf1-agent-_api_reference_session_html",
+      "url": "http://127.0.0.1:38339/api_reference/session.html",
+      "ok": true,
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100
+    },
+    {
+      "name": "monaco-faithful-dashboard",
+      "url": "http://127.0.0.1:3200/",
+      "ok": true,
+      "performance": 95,
+      "accessibility": 83,
+      "best_practices": 96,
+      "seo": 100
+    },
+    {
+      "name": "monaco-agent-dashboard",
+      "url": "http://127.0.0.1:3200/",
+      "ok": true,
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 96,
+      "seo": 100
+    },
+    {
+      "name": "f1dash-faithful-dashboard",
+      "url": "http://127.0.0.1:40649/dashboard/",
+      "ok": true,
+      "performance": 43,
+      "accessibility": 92,
+      "best_practices": 100,
+      "seo": 100
+    },
+    {
+      "name": "f1dash-agent-dashboard",
+      "url": "http://127.0.0.1:37647/dashboard/",
+      "ok": true,
+      "performance": 87,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100
+    }
+  ]
+}

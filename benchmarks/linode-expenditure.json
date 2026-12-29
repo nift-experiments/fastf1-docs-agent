@@ -1,0 +1,24 @@
+{
+  "provider": "Linode",
+  "instance_id": 115176692,
+  "label": "nift-f1-v424-f1-12291335",
+  "plan": "g8-dedicated-16-4",
+  "specs": {
+    "disk": 167936,
+    "memory": 16384,
+    "vcpus": 4,
+    "gpus": 0,
+    "transfer": 0,
+    "accelerated_devices": 0
+  },
+  "region": "us-sea",
+  "image": "linode/ubuntu24.04",
+  "price_hour_usd": 0.21,
+  "created_utc": "2026-12-29T13:35:58Z",
+  "deleted_utc": "2026-12-29T17:21:52Z",
+  "billed_hours_estimate": 3.765,
+  "estimated_compute_usd": 0.79,
+  "volumes": [],
+  "total_estimated_usd": 0.79,
+  "notes": "Single reused campaign instance for all four experiments; no block volumes; disk included in plan; temporary infrastructure deleted after evidence capture."
+}

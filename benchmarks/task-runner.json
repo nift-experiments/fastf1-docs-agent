@@ -1,0 +1,100 @@
+{
+  "monaco": {
+    "client": {
+      "ok": true,
+      "wall_s": 1.3406,
+      "tree_rss_mib": 352.63,
+      "stdout_tail": "vite v7.1.9 building for production...\ntransforming...\n\u2713 62 modules transformed.\nrendering chunks...\ncomputing gzip size...\npublic/assets/app.js  275.69 kB \u2502 gzip: 90.33 kB\n\u2713 built in 960ms\n",
+      "stderr_tail": ""
+    },
+    "verify": {
+      "ok": true,
+      "wall_s": 0.0397,
+      "tree_rss_mib": 21.16,
+      "stdout_tail": "true,\n    \"race control\": true,\n    \"team radio\": true,\n    \"speed trap\": true,\n    \"map api\": true,\n    \"disclaimer\": true\n  },\n  \"output_bytes\": 326624,\n  \"html_bytes\": 1267,\n  \"js_bytes\": 275654\n}\n",
+      "stderr_tail": ""
+    }
+  },
+  "monaco-agent": {
+    "verify": {
+      "ok": true,
+      "wall_s": 0.0387,
+      "tree_rss_mib": 21.23,
+      "stdout_tail": "\": true,\n    \"race control\": true,\n    \"team radio\": true,\n    \"speed trap\": true,\n    \"map api\": true,\n    \"disclaimer\": true\n  },\n  \"output_bytes\": 81992,\n  \"html_bytes\": 986,\n  \"js_bytes\": 26236\n}\n",
+      "stderr_tail": ""
+    }
+  },
+  "f1-dash": {
+    "verify": {
+      "ok": true,
+      "wall_s": 0.0406,
+      "tree_rss_mib": 29.33,
+      "stdout_tail": "rue,\n  \"issues\": [],\n  \"routes\": 9,\n  \"checks\": {\n    \"Race Control\": true,\n    \"Settings\": true,\n    \"Map\": true,\n    \"TRACK LIMITS\": true\n  },\n  \"output_bytes\": 4370568,\n  \"bundle_bytes\": 1843786\n}\n",
+      "stderr_tail": ""
+    }
+  },
+  "f1-dash-agent": {
+    "verify": {
+      "ok": true,
+      "wall_s": 0.0394,
+      "tree_rss_mib": 19.87,
+      "stdout_tail": ",\n    \"LIVE TIMING DATA\": true,\n    \"RACE CONTROL MESSAGES\": true,\n    \"TEAM RADIO\": true,\n    \"TRACK LIMITS\": true,\n    \"Championship\": true\n  },\n  \"output_bytes\": 1822391,\n  \"bundle_bytes\": 39174\n}\n",
+      "stderr_tail": ""
+    }
+  },
+  "f1db-catalogue": {
+    "render": {
+      "ok": true,
+      "wall_s": 3.9419,
+      "tree_rss_mib": 35.94,
+      "stdout_tail": "\ud83d\udce6 3090 files built successfully\ntime taken: 3.930775 seconds\n",
+      "stderr_tail": ""
+    },
+    "verify": {
+      "ok": true,
+      "wall_s": 0.961,
+      "tree_rss_mib": 37.87,
+      "stdout_tail": "{\n  \"ok\": true,\n  \"issues\": [],\n  \"routes\": 3090,\n  \"broken_link_targets\": 0,\n  \"seconds\": 0.906\n}\n",
+      "stderr_tail": ""
+    }
+  },
+  "f1db-catalogue-agent": {
+    "render": {
+      "ok": true,
+      "wall_s": 3.4249,
+      "tree_rss_mib": 36.54,
+      "stdout_tail": "\ud83d\udce6 3090 files built successfully\ntime taken: 3.411644 seconds\n",
+      "stderr_tail": ""
+    },
+    "verify": {
+      "ok": true,
+      "wall_s": 0.8731,
+      "tree_rss_mib": 36.84,
+      "stdout_tail": "{\n  \"ok\": true,\n  \"issues\": [],\n  \"routes\": 3090,\n  \"broken_link_targets\": 0,\n  \"seconds\": 0.818\n}\n",
+      "stderr_tail": ""
+    }
+  },
+  "fastf1-docs": {
+    "build": {
+      "ok": false,
+      "wall_s": 0.1427,
+      "tree_rss_mib": 44.31,
+      "stdout_tail": "",
+      "stderr_tail": "Traceback (most recent call last):\n  File \"/opt/work/repos/fastf1-docs/scripts/extract.py\", line 12, in <module>\n    from bs4 import BeautifulSoup, Comment\nModuleNotFoundError: No module named 'bs4'\n"
+    }
+  },
+  "fastf1-docs-agent": {
+    "build": {
+      "ok": false,
+      "wall_s": 0.1483,
+      "tree_rss_mib": 49.75,
+      "stdout_tail": "",
+      "stderr_tail": "back (most recent call last):\n  File \"/opt/work/repos/fastf1-docs-agent/scripts/extract.py\", line 12, in <module>\n    from bs4 import BeautifulSoup, Comment\nModuleNotFoundError: No module named 'bs4'\n"
+    }
+  },
+  "limits": {
+    "missing_task_rc": 1,
+    "missing_task_stderr_tail": "error: unknown task 'does-not-exist'\n  available tasks: build client test:fixture verify\n",
+    "missing_task_ok_nonzero": true
+  }
+}

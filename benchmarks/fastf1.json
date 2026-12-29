@@ -1,0 +1,967 @@
+{
+  "experiment": "fastf1-docs",
+  "host": "Linode g8-dedicated-16-4 4 vCPU 16 GiB us-sea",
+  "nift": "4.24.0",
+  "upstream_commit": "07d83bdc2676a75064da77ba6c3f185a9014fcbf",
+  "docs_data_submodule": "8397bc42d5e7b2a7b3936424896c6ce932890287",
+  "upstream_sphinx_cold": {
+    "elapsed_text": "2:17.29",
+    "peak_rss_mib": 1236.51,
+    "exit_status": 0,
+    "html_pages": 171,
+    "output_bytes": 22235243
+  },
+  "upstream_sphinx_warm": {
+    "cmd": "/opt/venvs/fastf1/bin/sphinx-build -b html . _build/html",
+    "rc": 0,
+    "wall_s": 6.5304,
+    "max_rss_mib": 211.83,
+    "tree_rss_mib": 213.59,
+    "stdout_tail": " [  7%] fastf1._api\nhighlighting module code... [ 13%] fastf1.core\nhighlighting module code... [ 20%] fastf1.ergast.interface\nhighlighting module code... [ 27%] fastf1.events\nhighlighting module code... [ 33%] fastf1.exceptions\nhighlighting module code... [ 40%] fastf1.internals.f1account\nhighlighting module code... [ 47%] fastf1.legacy\nhighlighting module code... [ 53%] fastf1.livetiming.client\nhighlighting module code... [ 60%] fastf1.livetiming.data\nhighlighting module code... [ 67%] fastf1.logger\nhighlighting module code... [ 73%] fastf1.mvapi.data\nhighlighting module code... [ 80%] fastf1.plotting._interface\nhighlighting module code... [ 87%] fastf1.plotting._plotting\nhighlighting module code... [ 93%] fastf1.req\nhighlighting module code... [100%] fastf1.utils\n\nwriting additional pages... search done\ndumping search index in English (code: en)... done\ndumping object inventory... done\n\nSphinx-Gallery successfully executed 0 out of 0 files subselected by:\n\n    gallery_conf[\"filename_pattern\"] = '/plot'\n    gallery_conf[\"ignore_pattern\"]   = '__init__\\\\.py'\n\nafter excluding 17 files that had previously been run (based on MD5).\n\nbuild succeeded.\n\nThe HTML pages are in _build/html.\n",
+    "stderr_tail": ""
+  },
+  "upstream_sphinx_doc_edit": {
+    "cmd": "/opt/venvs/fastf1/bin/sphinx-build -b html . _build/html",
+    "rc": 0,
+    "wall_s": 6.7001,
+    "max_rss_mib": 211.03,
+    "tree_rss_mib": 212.67,
+    "stdout_tail": "tf1._api\nhighlighting module code... [ 13%] fastf1.core\nhighlighting module code... [ 20%] fastf1.ergast.interface\nhighlighting module code... [ 27%] fastf1.events\nhighlighting module code... [ 33%] fastf1.exceptions\nhighlighting module code... [ 40%] fastf1.internals.f1account\nhighlighting module code... [ 47%] fastf1.legacy\nhighlighting module code... [ 53%] fastf1.livetiming.client\nhighlighting module code... [ 60%] fastf1.livetiming.data\nhighlighting module code... [ 67%] fastf1.logger\nhighlighting module code... [ 73%] fastf1.mvapi.data\nhighlighting module code... [ 80%] fastf1.plotting._interface\nhighlighting module code... [ 87%] fastf1.plotting._plotting\nhighlighting module code... [ 93%] fastf1.req\nhighlighting module code... [100%] fastf1.utils\n\nwriting additional pages... search done\ndumping search index in English (code: en)... done\ndumping object inventory... done\n\nSphinx-Gallery successfully executed 0 out of 0 files subselected by:\n\n    gallery_conf[\"filename_pattern\"] = '/plot'\n    gallery_conf[\"ignore_pattern\"]   = '__init__\\\\.py'\n\nafter excluding 17 files that had previously been run (based on MD5).\n\nbuild succeeded, 1 warning.\n\nThe HTML pages are in _build/html.\n",
+    "stderr_tail": "WARNING: cannot cache unpickleable configuration value: 'sphinx_gallery_conf' (because it contains a function, class, or module object) [config.cache]\n"
+  },
+  "upstream_sphinx_doc_restore": {
+    "cmd": "/opt/venvs/fastf1/bin/sphinx-build -b html . _build/html",
+    "rc": 0,
+    "wall_s": 6.3595,
+    "max_rss_mib": 211.15,
+    "tree_rss_mib": 212.77,
+    "stdout_tail": "tf1._api\nhighlighting module code... [ 13%] fastf1.core\nhighlighting module code... [ 20%] fastf1.ergast.interface\nhighlighting module code... [ 27%] fastf1.events\nhighlighting module code... [ 33%] fastf1.exceptions\nhighlighting module code... [ 40%] fastf1.internals.f1account\nhighlighting module code... [ 47%] fastf1.legacy\nhighlighting module code... [ 53%] fastf1.livetiming.client\nhighlighting module code... [ 60%] fastf1.livetiming.data\nhighlighting module code... [ 67%] fastf1.logger\nhighlighting module code... [ 73%] fastf1.mvapi.data\nhighlighting module code... [ 80%] fastf1.plotting._interface\nhighlighting module code... [ 87%] fastf1.plotting._plotting\nhighlighting module code... [ 93%] fastf1.req\nhighlighting module code... [100%] fastf1.utils\n\nwriting additional pages... search done\ndumping search index in English (code: en)... done\ndumping object inventory... done\n\nSphinx-Gallery successfully executed 0 out of 0 files subselected by:\n\n    gallery_conf[\"filename_pattern\"] = '/plot'\n    gallery_conf[\"ignore_pattern\"]   = '__init__\\\\.py'\n\nafter excluding 17 files that had previously been run (based on MD5).\n\nbuild succeeded, 1 warning.\n\nThe HTML pages are in _build/html.\n",
+    "stderr_tail": "WARNING: cannot cache unpickleable configuration value: 'sphinx_gallery_conf' (because it contains a function, class, or module object) [config.cache]\n"
+  },
+  "faithful": {
+    "complete_cold": {
+      "ok": true,
+      "wall_total_s": 4.6009,
+      "peak_tree_rss_mib": 70.07,
+      "peak_max_rss_mib": 68.31,
+      "stages": [
+        {
+          "stage": "extract",
+          "cmd": "/opt/venvs/fastf1/bin/python scripts/extract.py --html-dir /opt/bench/fastf1-upstream/docs/_build/html --mode faithful",
+          "rc": 0,
+          "wall_s": 4.4534,
+          "max_rss_mib": 68.31,
+          "tree_rss_mib": 70.07,
+          "stdout_tail": "{\"mode\": \"faithful\", \"pages\": 170, \"search_entries\": 170, \"assets_copied\": 295, \"changed\": {\"ctx\": 170, \"content\": 170, \"meta\": 4, \"pages_extracted\": 170, \"pages_cached\": 0}, \"seconds\": 4.29}\n",
+          "stderr_tail": ""
+        },
+        {
+          "stage": "nift",
+          "cmd": "/root/bin/nift-4.24.0 build --all",
+          "rc": 0,
+          "wall_s": 0.1093,
+          "max_rss_mib": 15.05,
+          "tree_rss_mib": 14.58,
+          "stdout_tail": "\ud83d\udce6 170 files built successfully\ntime taken: 0.101128 seconds\n",
+          "stderr_tail": ""
+        },
+        {
+          "stage": "search",
+          "cmd": "/opt/venvs/fastf1/bin/python scripts/build_search.py",
+          "rc": 0,
+          "wall_s": 0.0382,
+          "max_rss_mib": 13.81,
+          "tree_rss_mib": 12.11,
+          "stdout_tail": "{\"entries\": 170, \"bytes\": 215054, \"changed\": true, \"seconds\": 0.0037}\n",
+          "stderr_tail": ""
+        }
+      ]
+    },
+    "nift_only_full_render": {
+      "repeats": 5,
+      "ok": true,
+      "wall_median_s": 0.1142,
+      "wall_min_s": 0.1105,
+      "wall_max_s": 0.1243,
+      "tree_rss_median_mib": 15.09,
+      "max_rss_median_mib": 15.18,
+      "samples": [
+        {
+          "wall_s": 0.1118,
+          "tree_rss_mib": 15.12,
+          "max_rss_mib": 15.18,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.1142,
+          "tree_rss_mib": 15.3,
+          "max_rss_mib": 15.41,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.1203,
+          "tree_rss_mib": 14.77,
+          "max_rss_mib": 15.18,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.1105,
+          "tree_rss_mib": 15.09,
+          "max_rss_mib": 15.06,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.1243,
+          "tree_rss_mib": 14.87,
+          "max_rss_mib": 15.18,
+          "rc": 0
+        }
+      ]
+    },
+    "warm_complete": {
+      "ok": true,
+      "wall_total_s": 0.4576,
+      "peak_tree_rss_mib": 36.46,
+      "peak_max_rss_mib": 34.89,
+      "stages": [
+        {
+          "stage": "extract",
+          "cmd": "/opt/venvs/fastf1/bin/python scripts/extract.py --html-dir /opt/bench/fastf1-upstream/docs/_build/html --mode faithful",
+          "rc": 0,
+          "wall_s": 0.286,
+          "max_rss_mib": 34.89,
+          "tree_rss_mib": 36.46,
+          "stdout_tail": "{\"mode\": \"faithful\", \"pages\": 170, \"search_entries\": 170, \"assets_copied\": 295, \"changed\": {\"ctx\": 0, \"content\": 0, \"meta\": 0, \"pages_extracted\": 0, \"pages_cached\": 170}, \"seconds\": 0.163}\n",
+          "stderr_tail": ""
+        },
+        {
+          "stage": "nift",
+          "cmd": "/root/bin/nift-4.24.0 build --all",
+          "rc": 0,
+          "wall_s": 0.1338,
+          "max_rss_mib": 14.93,
+          "tree_rss_mib": 15.05,
+          "stdout_tail": "\ud83d\udce6 170 files built successfully\ntime taken: 0.123898 seconds\n",
+          "stderr_tail": ""
+        },
+        {
+          "stage": "search",
+          "cmd": "/opt/venvs/fastf1/bin/python scripts/build_search.py",
+          "rc": 0,
+          "wall_s": 0.0378,
+          "max_rss_mib": 13.81,
+          "tree_rss_mib": 12.52,
+          "stdout_tail": "{\"entries\": 170, \"bytes\": 215054, \"changed\": false, \"seconds\": 0.0034}\n",
+          "stderr_tail": ""
+        }
+      ]
+    },
+    "noop_nift": {
+      "repeats": 20,
+      "ok": true,
+      "wall_median_s": 0.0263,
+      "wall_min_s": 0.0137,
+      "wall_max_s": 0.0275,
+      "tree_rss_median_mib": 1.56,
+      "tree_rss_max_mib": 10.87,
+      "max_rss_median_mib": 8.75,
+      "samples": [
+        {
+          "wall_s": 0.0256,
+          "tree_rss_mib": 9.49,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0254,
+          "tree_rss_mib": 10.87,
+          "max_rss_mib": 8.88,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0256,
+          "tree_rss_mib": 1.57,
+          "max_rss_mib": 8.88,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0267,
+          "tree_rss_mib": 9.23,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0264,
+          "tree_rss_mib": 10.86,
+          "max_rss_mib": 8.88,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0275,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.0,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0263,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.62,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0254,
+          "tree_rss_mib": 10.83,
+          "max_rss_mib": 8.88,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0257,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0257,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.88,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0137,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0258,
+          "tree_rss_mib": 9.91,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0271,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0139,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.88,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.027,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.88,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0265,
+          "tree_rss_mib": 10.82,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0269,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0263,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.88,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0271,
+          "tree_rss_mib": 1.57,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0264,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        }
+      ],
+      "last": {
+        "cmd": "/root/bin/nift-4.24.0 build",
+        "rc": 0,
+        "wall_s": 0.0264,
+        "max_rss_mib": 8.75,
+        "tree_rss_mib": 1.56,
+        "stdout_tail": "\u2713 170 tracked files are up to date\ntime taken: 0.013649 seconds\n",
+        "stderr_tail": ""
+      }
+    },
+    "targeted": {
+      "repeats": 20,
+      "ok": true,
+      "wall_median_s": 0.013,
+      "wall_min_s": 0.0129,
+      "wall_max_s": 0.0137,
+      "tree_rss_median_mib": 1.56,
+      "tree_rss_max_mib": 1.57,
+      "max_rss_median_mib": 9.25,
+      "samples": [
+        {
+          "wall_s": 0.0129,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.12,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0129,
+          "tree_rss_mib": 1.57,
+          "max_rss_mib": 9.25,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.013,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.25,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0132,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.12,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0132,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.12,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0131,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.12,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0129,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.24,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0137,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.25,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0131,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.25,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0137,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.12,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0131,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.25,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0131,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.24,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.013,
+          "tree_rss_mib": 1.57,
+          "max_rss_mib": 9.25,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0129,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.25,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.013,
+          "tree_rss_mib": 1.57,
+          "max_rss_mib": 9.25,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.013,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.25,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.013,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.12,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.013,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.38,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0129,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.25,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.013,
+          "tree_rss_mib": 1.57,
+          "max_rss_mib": 9.5,
+          "rc": 0
+        }
+      ],
+      "last": {
+        "cmd": "/root/bin/nift-4.24.0 build api_reference/session",
+        "rc": 0,
+        "wall_s": 0.013,
+        "max_rss_mib": 9.5,
+        "tree_rss_mib": 1.57,
+        "stdout_tail": "\ud83d\udce6 all 1 specified files built successfully\ntime taken: 0.005432 seconds\n",
+        "stderr_tail": ""
+      }
+    },
+    "content_edit": {
+      "cmd": "/root/bin/nift-4.24.0 build",
+      "rc": 0,
+      "wall_s": 0.026,
+      "max_rss_mib": 9.47,
+      "tree_rss_mib": 9.49,
+      "stdout_tail": "built api_reference/session\n    \u21b3 dependency changed: generated/ctx/api_reference__session.json\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.018585 seconds\n",
+      "stderr_tail": ""
+    },
+    "content_edit_marker": true,
+    "component_edit": {
+      "cmd": "/root/bin/nift-4.24.0 build",
+      "rc": 0,
+      "wall_s": 0.0267,
+      "max_rss_mib": 8.88,
+      "tree_rss_mib": 1.56,
+      "stdout_tail": "\u2713 170 tracked files are up to date\ntime taken: 0.01362 seconds\n",
+      "stderr_tail": ""
+    },
+    "template_edit": {
+      "cmd": "/root/bin/nift-4.24.0 build",
+      "rc": 0,
+      "wall_s": 0.159,
+      "max_rss_mib": 14.95,
+      "tree_rss_mib": 15.17,
+      "stdout_tail": "rebuild causes:\n  \u21b3 dependency changed: templates/page.html \u2192 170 files\naffected files: 404, _modules/fastf1/_api, _modules/fastf1/core, _modules/fastf1/ergast/interface, _modules/fastf1/events  +165 more\n\ud83d\udce6 170 files rebuilt successfully\ntime taken: 0.145934 seconds\n",
+      "stderr_tail": ""
+    },
+    "add_page": {
+      "cmd": "/root/bin/nift-4.24.0 build",
+      "rc": 0,
+      "wall_s": 0.026,
+      "max_rss_mib": 9.04,
+      "tree_rss_mib": 9.43,
+      "stdout_tail": "built bench-temp\n    \u21b3 generated output is missing\n    \u21b3 page build metadata is missing\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.017148 seconds\n",
+      "stderr_tail": ""
+    },
+    "add_page_output_exists": true,
+    "remove_page": {
+      "cmd": "/root/bin/nift-4.24.0 rm bench-temp",
+      "rc": 0,
+      "wall_s": 0.0132,
+      "max_rss_mib": 6.88,
+      "tree_rss_mib": 1.56,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    "remove_page_output_exists": false,
+    "batch_changes": {
+      "cmd": "/root/bin/nift-4.24.0 build",
+      "rc": 0,
+      "wall_s": 0.0273,
+      "max_rss_mib": 10.68,
+      "tree_rss_mib": 10.91,
+      "stdout_tail": "built api_reference/events\n    \u21b3 dependency changed: generated/ctx/api_reference__events.json\nbuilt api_reference/session\n    \u21b3 dependency changed: generated/ctx/api_reference__session.json\nbuilt api_reference/telemetry\n    \u21b3 dependency changed: generated/ctx/api_reference__telemetry.json\nbuilt api_reference/utils\n    \u21b3 dependency changed: generated/ctx/api_reference__utils.json\nbuilt changelog/current\n    \u21b3 dependency changed: generated/ctx/changelog__current.json\nbuilt contributing/coding_guide\n    \u21b3 dependency changed: generated/ctx/contributing__coding_guide.json\nbuilt contributing/testing\n    \u21b3 dependency changed: generated/ctx/contributing__testing.json\nbuilt data_reference/time_explanation\n    \u21b3 dependency changed: generated/ctx/data_reference__time_explanation.json\nbuilt getting_started/basics\n    \u21b3 dependency changed: generated/ctx/getting_started__basics.json\nbuilt getting_started/installation\n    \u21b3 dependency changed: generated/ctx/getting_started__installation.json\n\ud83d\udce6 10 files rebuilt successfully\ntime taken: 0.022852 seconds\n",
+      "stderr_tail": ""
+    },
+    "batch_changed_pages": 10,
+    "output": {
+      "files": 472,
+      "bytes": 14914739
+    }
+  },
+  "agent": {
+    "complete_cold": {
+      "ok": true,
+      "wall_total_s": 5.7464,
+      "peak_tree_rss_mib": 70.54,
+      "peak_max_rss_mib": 68.83,
+      "stages": [
+        {
+          "stage": "extract",
+          "cmd": "/opt/venvs/fastf1/bin/python scripts/extract.py --html-dir /opt/bench/fastf1-upstream/docs/_build/html --mode agent",
+          "rc": 0,
+          "wall_s": 5.5952,
+          "max_rss_mib": 68.83,
+          "tree_rss_mib": 70.54,
+          "stdout_tail": "{\"mode\": \"agent\", \"pages\": 170, \"search_entries\": 170, \"assets_copied\": 93, \"changed\": {\"ctx\": 170, \"content\": 170, \"meta\": 4, \"pages_extracted\": 170, \"pages_cached\": 0}, \"seconds\": 5.418}\n",
+          "stderr_tail": ""
+        },
+        {
+          "stage": "nift",
+          "cmd": "/root/bin/nift-4.24.0 build --all",
+          "rc": 0,
+          "wall_s": 0.1116,
+          "max_rss_mib": 14.62,
+          "tree_rss_mib": 16.1,
+          "stdout_tail": "\ud83d\udce6 170 files built successfully\ntime taken: 0.10047 seconds\n",
+          "stderr_tail": ""
+        },
+        {
+          "stage": "search",
+          "cmd": "/opt/venvs/fastf1/bin/python scripts/build_search.py",
+          "rc": 0,
+          "wall_s": 0.0396,
+          "max_rss_mib": 13.02,
+          "tree_rss_mib": 12.5,
+          "stdout_tail": "{\"entries\": 170, \"bytes\": 139618, \"changed\": true, \"seconds\": 0.0025}\n",
+          "stderr_tail": ""
+        }
+      ]
+    },
+    "nift_only_full_render": {
+      "repeats": 5,
+      "ok": true,
+      "wall_median_s": 0.1067,
+      "wall_min_s": 0.0969,
+      "wall_max_s": 0.1081,
+      "tree_rss_median_mib": 15.56,
+      "max_rss_median_mib": 14.03,
+      "samples": [
+        {
+          "wall_s": 0.1074,
+          "tree_rss_mib": 15.56,
+          "max_rss_mib": 14.03,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.1081,
+          "tree_rss_mib": 15.45,
+          "max_rss_mib": 13.6,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.1067,
+          "tree_rss_mib": 15.63,
+          "max_rss_mib": 13.84,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0969,
+          "tree_rss_mib": 16.21,
+          "max_rss_mib": 14.62,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0984,
+          "tree_rss_mib": 14.16,
+          "max_rss_mib": 14.21,
+          "rc": 0
+        }
+      ]
+    },
+    "warm_complete": {
+      "ok": true,
+      "wall_total_s": 0.4297,
+      "peak_tree_rss_mib": 35.07,
+      "peak_max_rss_mib": 34.16,
+      "stages": [
+        {
+          "stage": "extract",
+          "cmd": "/opt/venvs/fastf1/bin/python scripts/extract.py --html-dir /opt/bench/fastf1-upstream/docs/_build/html --mode agent",
+          "rc": 0,
+          "wall_s": 0.251,
+          "max_rss_mib": 34.16,
+          "tree_rss_mib": 35.07,
+          "stdout_tail": "{\"mode\": \"agent\", \"pages\": 170, \"search_entries\": 170, \"assets_copied\": 93, \"changed\": {\"ctx\": 0, \"content\": 0, \"meta\": 0, \"pages_extracted\": 0, \"pages_cached\": 170}, \"seconds\": 0.125}\n",
+          "stderr_tail": ""
+        },
+        {
+          "stage": "nift",
+          "cmd": "/root/bin/nift-4.24.0 build --all",
+          "rc": 0,
+          "wall_s": 0.1402,
+          "max_rss_mib": 14.5,
+          "tree_rss_mib": 16.19,
+          "stdout_tail": "\ud83d\udce6 170 files built successfully\ntime taken: 0.126878 seconds\n",
+          "stderr_tail": ""
+        },
+        {
+          "stage": "search",
+          "cmd": "/opt/venvs/fastf1/bin/python scripts/build_search.py",
+          "rc": 0,
+          "wall_s": 0.0385,
+          "max_rss_mib": 13.02,
+          "tree_rss_mib": 12.14,
+          "stdout_tail": "{\"entries\": 170, \"bytes\": 139618, \"changed\": false, \"seconds\": 0.0023}\n",
+          "stderr_tail": ""
+        }
+      ]
+    },
+    "noop_nift": {
+      "repeats": 20,
+      "ok": true,
+      "wall_median_s": 0.0258,
+      "wall_min_s": 0.0128,
+      "wall_max_s": 0.0271,
+      "tree_rss_median_mib": 1.56,
+      "tree_rss_max_mib": 10.81,
+      "max_rss_median_mib": 8.75,
+      "samples": [
+        {
+          "wall_s": 0.0265,
+          "tree_rss_mib": 1.57,
+          "max_rss_mib": 8.88,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0129,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0264,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0258,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0262,
+          "tree_rss_mib": 1.57,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0128,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.88,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0259,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.57,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0266,
+          "tree_rss_mib": 1.57,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0137,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.0,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0262,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0261,
+          "tree_rss_mib": 10.44,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.013,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0263,
+          "tree_rss_mib": 10.81,
+          "max_rss_mib": 8.88,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.026,
+          "tree_rss_mib": 1.57,
+          "max_rss_mib": 8.88,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0258,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.88,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0128,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.88,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0131,
+          "tree_rss_mib": 1.57,
+          "max_rss_mib": 8.38,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0137,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.12,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0271,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.75,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0136,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 8.62,
+          "rc": 0
+        }
+      ],
+      "last": {
+        "cmd": "/root/bin/nift-4.24.0 build",
+        "rc": 0,
+        "wall_s": 0.0136,
+        "max_rss_mib": 8.62,
+        "tree_rss_mib": 1.56,
+        "stdout_tail": "\u2713 170 tracked files are up to date\ntime taken: 0.009693 seconds\n",
+        "stderr_tail": ""
+      }
+    },
+    "targeted": {
+      "repeats": 20,
+      "ok": true,
+      "wall_median_s": 0.0136,
+      "wall_min_s": 0.0129,
+      "wall_max_s": 0.0138,
+      "tree_rss_median_mib": 1.56,
+      "tree_rss_max_mib": 1.57,
+      "max_rss_median_mib": 9.21,
+      "samples": [
+        {
+          "wall_s": 0.013,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.09,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0131,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.21,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0136,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.21,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.013,
+          "tree_rss_mib": 1.57,
+          "max_rss_mib": 9.34,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.013,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.09,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.013,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.21,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0136,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.34,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0136,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.21,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0136,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.21,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0137,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.34,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0131,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.21,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0136,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.21,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0137,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.46,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0137,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.09,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0131,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.21,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0136,
+          "tree_rss_mib": 1.57,
+          "max_rss_mib": 9.09,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0137,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.34,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0129,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.46,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0137,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.33,
+          "rc": 0
+        },
+        {
+          "wall_s": 0.0138,
+          "tree_rss_mib": 1.56,
+          "max_rss_mib": 9.21,
+          "rc": 0
+        }
+      ],
+      "last": {
+        "cmd": "/root/bin/nift-4.24.0 build api_reference/session",
+        "rc": 0,
+        "wall_s": 0.0138,
+        "max_rss_mib": 9.21,
+        "tree_rss_mib": 1.56,
+        "stdout_tail": "\ud83d\udce6 all 1 specified files built successfully\ntime taken: 0.005063 seconds\n",
+        "stderr_tail": ""
+      }
+    },
+    "content_edit": {
+      "cmd": "/root/bin/nift-4.24.0 build",
+      "rc": 0,
+      "wall_s": 0.0263,
+      "max_rss_mib": 9.28,
+      "tree_rss_mib": 10.97,
+      "stdout_tail": "built api_reference/session\n    \u21b3 dependency changed: generated/ctx/api_reference__session.json\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.015226 seconds\n",
+      "stderr_tail": ""
+    },
+    "content_edit_marker": true,
+    "component_edit": {
+      "cmd": "/root/bin/nift-4.24.0 build",
+      "rc": 0,
+      "wall_s": 0.0263,
+      "max_rss_mib": 8.62,
+      "tree_rss_mib": 1.56,
+      "stdout_tail": "\u2713 170 tracked files are up to date\ntime taken: 0.013505 seconds\n",
+      "stderr_tail": ""
+    },
+    "template_edit": {
+      "cmd": "/root/bin/nift-4.24.0 build",
+      "rc": 0,
+      "wall_s": 0.1383,
+      "max_rss_mib": 14.79,
+      "tree_rss_mib": 16.56,
+      "stdout_tail": "rebuild causes:\n  \u21b3 dependency changed: templates/page.html \u2192 170 files\naffected files: 404, _modules/fastf1/_api, _modules/fastf1/core, _modules/fastf1/ergast/interface, _modules/fastf1/events  +165 more\n\ud83d\udce6 170 files rebuilt successfully\ntime taken: 0.130181 seconds\n",
+      "stderr_tail": ""
+    },
+    "add_page": {
+      "cmd": "/root/bin/nift-4.24.0 build",
+      "rc": 0,
+      "wall_s": 0.0271,
+      "max_rss_mib": 9.16,
+      "tree_rss_mib": 10.93,
+      "stdout_tail": "built bench-temp\n    \u21b3 generated output is missing\n    \u21b3 page build metadata is missing\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.015019 seconds\n",
+      "stderr_tail": ""
+    },
+    "add_page_output_exists": true,
+    "remove_page": {
+      "cmd": "/root/bin/nift-4.24.0 rm bench-temp",
+      "rc": 0,
+      "wall_s": 0.0129,
+      "max_rss_mib": 6.62,
+      "tree_rss_mib": 1.56,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    "remove_page_output_exists": false,
+    "batch_changes": {
+      "cmd": "/root/bin/nift-4.24.0 build",
+      "rc": 0,
+      "wall_s": 0.027,
+      "max_rss_mib": 10.43,
+      "tree_rss_mib": 12.16,
+      "stdout_tail": "built api_reference/events\n    \u21b3 dependency changed: generated/ctx/api_reference__events.json\nbuilt api_reference/session\n    \u21b3 dependency changed: generated/ctx/api_reference__session.json\nbuilt api_reference/telemetry\n    \u21b3 dependency changed: generated/ctx/api_reference__telemetry.json\nbuilt api_reference/utils\n    \u21b3 dependency changed: generated/ctx/api_reference__utils.json\nbuilt changelog/current\n    \u21b3 dependency changed: generated/ctx/changelog__current.json\nbuilt contributing/coding_guide\n    \u21b3 dependency changed: generated/ctx/contributing__coding_guide.json\nbuilt contributing/testing\n    \u21b3 dependency changed: generated/ctx/contributing__testing.json\nbuilt data_reference/time_explanation\n    \u21b3 dependency changed: generated/ctx/data_reference__time_explanation.json\nbuilt getting_started/basics\n    \u21b3 dependency changed: generated/ctx/getting_started__basics.json\nbuilt getting_started/installation\n    \u21b3 dependency changed: generated/ctx/getting_started__installation.json\n\ud83d\udce6 10 files rebuilt successfully\ntime taken: 0.019474 seconds\n",
+      "stderr_tail": ""
+    },
+    "batch_changed_pages": 10,
+    "output": {
+      "files": 270,
+      "bytes": 7207422
+    }
+  }
+}

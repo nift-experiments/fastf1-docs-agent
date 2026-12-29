@@ -1,0 +1,50 @@
+$[p := "generated/ctx/" + page.name.replace("/", "__") + ".json"]$[d := inject(p)]$[s := inject("generated/site.json")]<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$[html_escape(d.t)] — FastF1 documentation</title>
+<meta name="description" content="$[attr_escape(d.d)]">
+<link rel="canonical" href="$[s.base]$[d.r]">
+<meta name="generator" content="Nift">
+<meta name="theme-color" content="#141416">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/assets/docs.css">
+</head>
+<body class="page-$[html_escape(page.name.replace("/", "-"))]">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="/"><img src="/assets/banner.png" alt="" height="28"><span>FastF1 <small>v$[html_escape(s.v)]</small></span></a>
+    <nav class="topnav" aria-label="Documentation sections">@for(sec : s.sec){<a href="$[sec[2]]"@if(d.sec == sec[0]){ class="active" aria-current="true"}>$[html_escape(sec[1])]</a>}</nav>
+    <div class="top-actions"><button id="search-open" type="button" aria-haspopup="dialog">Search <kbd>/</kbd></button><button id="theme-toggle" type="button" aria-label="Toggle colour theme">Theme</button><button id="nav-toggle" type="button" aria-label="Toggle navigation">Menu</button></div>
+  </div>
+</header>
+<div class="layout">
+@if(page.name != "index" && page.name != "404"){
+<aside class="sidebar" id="sidebar" aria-label="Section navigation">
+  <p class="sidebar-title">Section navigation</p>
+  @if(d.sec != ""){@for(item : s.tree[d.sec]){<a class="nav-link" href="$[item[1]]">$[html_escape(item[0])]</a>@for(ch : item[2]){<a class="nav-link sub" href="$[ch[1]]">$[html_escape(ch[0])]</a>}}}else{@for(sec : s.sec){<a class="nav-link" href="$[sec[2]]">$[html_escape(sec[1])]</a>}}
+</aside>
+}
+<main id="main" class="main">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">@for(b : d.bc){<a href="$[b[1]]">$[html_escape(b[0])]</a><span aria-hidden="true">/</span>}</nav>
+  @if(page.name == "search"){<section class="search-page"><h1>Search</h1><div class="search-inline"><label for="page-search">Search the documentation</label><input id="page-search" type="search" placeholder="Search FastF1 docs…" autocomplete="off"></div><p id="page-search-status" class="muted" role="status" aria-live="polite"></p><div id="page-search-results" class="search-results"></div></section>}
+  <div class="content-grid">
+    <article class="doc-content">$[d.b]</article>
+    @if(d.toc.size() > 0 && page.name != "index"){<aside class="toc" aria-label="On this page"><p class="toc-title">On this page</p>@for(t : d.toc){<a href="#$[attr_escape(t[0])]">$[html_escape(t[1])]</a>}</aside>}
+  </div>
+  <nav class="prev-next" aria-label="Page navigation">
+    @if(d.pv){<a class="prev" href="$[d.pv[1]]"><small>Previous</small><span>$[html_escape(d.pv[0])]</span></a>}else{<span></span>}
+    @if(d.nx){<a class="next" href="$[d.nx[1]]"><small>Next</small><span>$[html_escape(d.nx[0])]</span></a>}
+  </nav>
+</main>
+</div>
+<footer class="footer"><div><p><strong>FastF1 documentation</strong> · Agent-optimised Nift v4.24.0 migration experiment. Not affiliated with or endorsed by FastF1, Formula 1, the FIA or Formula One Licensing B.V.</p><p>Retained Python documentation sources and Sphinx extraction from <a href="$[s.repo]">theOehrly/Fast-F1</a> at <code>$[s.c]</code> · MIT licensed.</p></div></footer>
+<div class="search-dialog" id="search-dialog" role="dialog" aria-modal="true" aria-labelledby="search-title" hidden>
+  <div class="search-panel"><div class="search-head"><h2 id="search-title">Search FastF1 documentation</h2><button id="search-close" type="button" aria-label="Close search">×</button></div><input id="search-input" type="search" placeholder="Search pages, API symbols and headings…" autocomplete="off"><p id="search-status" class="muted" role="status" aria-live="polite"></p><div id="search-results" class="search-results"></div></div>
+</div>
+<script src="/assets/docs.js" defer></script>
+<div hidden>@content</div>
+</body>
+</html>

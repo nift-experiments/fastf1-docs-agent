@@ -1,0 +1,88 @@
+_api        WARNING 	Driver 241: Position data is incomplete!
+_api        WARNING 	Driver 242: Position data is incomplete!
+_api        WARNING 	Driver 243: Position data is incomplete!
+events      WARNING 	Correcting user input 'United States Grand Prix' to 'United States Grand Prix'
+events      WARNING 	Correcting user input 'United States Grand Prix' to 'United States Grand Prix'
+events      WARNING 	Correcting user input 'Qatar Grand Prix' to 'Qatar Grand Prix'
+events      WARNING 	Correcting user input 'Qatar Grand Prix' to 'Qatar Grand Prix'
+findfont: Failed to find font weight medium for DejaVu Sans, now using 400.
+core        WARNING 	Driver 33 completed the race distance 00:00.061000 before the recorded end of the session.
+_api        WARNING 	Driver 241: Position data is incomplete!
+_api        WARNING 	Driver 242: Position data is incomplete!
+_api        WARNING 	Driver 243: Position data is incomplete!
+findfont: Failed to find font weight medium for DejaVu Sans Mono, now using 400.
+/opt/bench/fastf1-upstream/fastf1/exceptions.py:31: UserWarning: `InvalidSessionError` is deprecated and will be removed in a future version.
+  warnings.warn(f"`{name}` is deprecated and will be removed in a "
+events      WARNING 	Correcting user input 'Italy' to 'Italian Grand Prix'
+core        WARNING 	Driver 10 completed the race distance 00:00.096000 before the recorded end of the session.
+_api        WARNING 	Driver 241: Position data is incomplete!
+_api        WARNING 	Driver 242: Position data is incomplete!
+_api        WARNING 	Driver 243: Position data is incomplete!
+<string>:28: FutureWarning: `fastf1.legacy.inject_driver_ahead` is deprecated and will be removed in a future release. Use `fastf1.core.Telemetry.add_driver_ahead` instead.
+WARNING: cannot cache unpickleable configuration value: 'sphinx_gallery_conf' (because it contains a function, class, or module object) [config.cache]
+/opt/bench/fastf1-upstream/fastf1/core.py:docstring of fastf1.core.DriverResult:1: WARNING: py:class reference target not found: fastf1.internals.pandas_base.BaseSeries [ref.class]
+/opt/bench/fastf1-upstream/fastf1/core.py:docstring of fastf1.core.Lap:1: WARNING: py:class reference target not found: fastf1.internals.pandas_base.BaseSeries [ref.class]
+/opt/bench/fastf1-upstream/fastf1/core.py:docstring of fastf1.core.Laps:1: WARNING: py:class reference target not found: fastf1.internals.pandas_base.BaseDataFrame [ref.class]
+/opt/bench/fastf1-upstream/docs/api_reference/api_autogen/fastf1.core.Laps.rst:2: WARNING: py:exc reference target not found: messages are not loaded [ref.exc]
+/opt/bench/fastf1-upstream/fastf1/core.py:docstring of fastf1.core.SessionResults:1: WARNING: py:class reference target not found: fastf1.internals.pandas_base.BaseDataFrame [ref.class]
+/opt/bench/fastf1-upstream/fastf1/ergast/interface.py:docstring of fastf1.ergast.interface.ErgastResultFrame:1: WARNING: py:class reference target not found: fastf1.internals.pandas_base.BaseDataFrame [ref.class]
+/opt/bench/fastf1-upstream/fastf1/events.py:docstring of fastf1.events.Event:1: WARNING: py:class reference target not found: fastf1.internals.pandas_base.BaseSeries [ref.class]
+/opt/bench/fastf1-upstream/fastf1/events.py:docstring of fastf1.events.EventSchedule:1: WARNING: py:class reference target not found: fastf1.internals.pandas_base.BaseDataFrame [ref.class]
+<unknown>:1: WARNING: py:class reference target not found: requests.models.Response [ref.class]
+<unknown>:1: WARNING: py:class reference target not found: requests.models.Response [ref.class]
+/opt/bench/fastf1-upstream/fastf1/utils.py:docstring of fastf1.utils:3: WARNING: py:mod reference target not found: fastf1._utils [ref.mod]
+# 2026-12-29 15:05:18,081 INFO kaleido.kaleido kaleido.py:295 -- Waiting for all cleanups to finish.
+
+# 2026-12-29 15:05:18,081 INFO kaleido.kaleido kaleido.py:301 -- Exiting Kaleido.
+
+# 2026-12-29 15:05:18,081 INFO choreographer.utils._tmpfile _tmpfile.py:157 -- TemporaryDirectory.cleanup() worked.
+
+# 2026-12-29 15:05:18,081 INFO choreographer.utils._tmpfile _tmpfile.py:181 -- shutil.rmtree worked.
+
+# 2026-12-29 15:05:18,081 INFO choreographer.browser_async browser_async.py:261 -- Closing browser.
+
+# 2026-12-29 15:05:18,083 INFO choreographer.utils._tmpfile _tmpfile.py:157 -- TemporaryDirectory.cleanup() worked.
+
+# 2026-12-29 15:05:18,083 INFO choreographer.utils._tmpfile _tmpfile.py:181 -- shutil.rmtree worked.
+
+# 2026-12-29 15:05:18,083 INFO choreographer.browser_async browser_async.py:261 -- Closing browser.
+
+# 2026-12-29 15:05:18,083 INFO kaleido.kaleido kaleido.py:281 -- Cancelling tasks.
+
+# 2026-12-29 15:05:18,083 INFO kaleido.kaleido kaleido.py:286 -- Exiting Kaleido/Choreo.
+
+# 2026-12-29 15:05:18,198 INFO choreographer.utils._tmpfile _tmpfile.py:157 -- TemporaryDirectory.cleanup() worked.
+
+# 2026-12-29 15:05:18,198 INFO choreographer.utils._tmpfile _tmpfile.py:181 -- shutil.rmtree worked.
+
+# 2026-12-29 15:05:18,198 INFO kaleido.kaleido kaleido.py:281 -- Cancelling tasks.
+
+# 2026-12-29 15:05:18,198 INFO kaleido.kaleido kaleido.py:286 -- Exiting Kaleido/Choreo.
+
+# 2026-12-29 15:05:18,477 INFO choreographer.utils._tmpfile _tmpfile.py:157 -- TemporaryDirectory.cleanup() worked.
+
+# 2026-12-29 15:05:18,478 INFO choreographer.utils._tmpfile _tmpfile.py:181 -- shutil.rmtree worked.
+
+	Command being timed: "timeout 1200 /opt/venvs/fastf1/bin/sphinx-build -b html . _build/html"
+	User time (seconds): 135.16
+	System time (seconds): 3.38
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:17.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1266188
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 174
+	Minor (reclaiming a frame) page faults: 890317
+	Voluntary context switches: 39518
+	Involuntary context switches: 2176
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 1420456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

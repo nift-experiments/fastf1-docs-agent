@@ -1,0 +1,71 @@
+{
+  "ok": true,
+  "scenarios": [
+    {
+      "name": "emptied page output",
+      "detected": true,
+      "issues": [
+        "article missing: /api_reference/session.html",
+        "migration-introduced missing fragments: 22"
+      ],
+      "restored_exactly": true,
+      "baseline_ok_after": true,
+      "ok": true
+    },
+    {
+      "name": "missing route file",
+      "detected": true,
+      "issues": [
+        "missing routes: 1",
+        "migration-introduced broken links: 1",
+        "search entry count 170 != pages 169"
+      ],
+      "restored_exactly": true,
+      "baseline_ok_after": true,
+      "ok": true
+    },
+    {
+      "name": "removed API anchor id",
+      "detected": true,
+      "issues": [
+        "pages with missing anchors/ids: 1",
+        "pages with extra anchors/ids: 1",
+        "migration-introduced missing fragments: 1"
+      ],
+      "restored_exactly": true,
+      "baseline_ok_after": true,
+      "ok": true
+    },
+    {
+      "name": "altered API signature text",
+      "detected": true,
+      "issues": [
+        "content text mismatches: 1"
+      ],
+      "restored_exactly": true,
+      "baseline_ok_after": true,
+      "ok": true
+    },
+    {
+      "name": "broken internal link",
+      "detected": true,
+      "issues": [
+        "migration-introduced broken links: 1"
+      ],
+      "restored_exactly": true,
+      "baseline_ok_after": true,
+      "ok": true
+    },
+    {
+      "name": "search index entry count",
+      "detected": true,
+      "issues": [
+        "search entry count 169 != pages 170"
+      ],
+      "restored_exactly": true,
+      "baseline_ok_after": true,
+      "ok": true
+    }
+  ],
+  "failures": []
+}
