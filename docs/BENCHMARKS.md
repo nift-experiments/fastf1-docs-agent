@@ -1,5 +1,19 @@
 # Benchmark summary — FastF1 documentation (agent-optimised)
 
+## Round two (primary) — Operation 1.80 direct Sphinx export
+
+Linode g8-dedicated-16-4 (4 dedicated vCPU, 16 GiB, us-sea), Sphinx 8.2.3, FastF1 upstream `07d83bdc...`, docs data `8397bc42...`, Nift v4.24.0.
+
+- Direct Sphinx-to-Nift pipeline (`scripts/sphinx_direct.py` + `scripts/nift_export.py`): Sphinx still runs upstream autodoc/gallery/theme; the extension captures rendered bodies and doctree metadata without parsing generated HTML, exporting compact agent contexts/assets/search records directly.
+- Direct warm complete publication: **6.389 s median** (6.069-11.485 s range across 3 runs); RST edit 6.549 s; Nift-only full render 0.103 s; no-op 24.9 ms; content edit 25.4 ms; template edit 141 ms. Output 264 files / 7.14 MB.
+- Direct pipeline verification: 170/170 routes, 916 anchors, 209 API signatures, 0 migration missing fragments, 0 broken links, 30 inherited upstream missing-fragment references.
+- Complete source-to-HTML cold publication remains dominated by upstream Sphinx gallery execution (round-one 137.29 s); direct export adds ~0.15 s and eliminates the round-one HTML extraction stage.
+
+- Evidence: `benchmarks/r2-fastf1.json`, `benchmarks/r2-fastf1-verify-*.json`, `generated/sphinx-direct-report.json`.
+
+## Round one (historical archive)
+
+
 Linode g8-dedicated-16-4 (4 vCPU, 16 GiB, us-sea), Nift v4.24.0, same upstream/source pins.
 
 - Compact per-page contexts, single shared template, compact 4-field search entries (139,618 bytes vs 215,054 faithful), referenced-only assets (93 vs 295), identical 170 routes and all anchors/signatures/content.

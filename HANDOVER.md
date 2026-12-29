@@ -329,3 +329,4 @@ Prefer documented Nift behaviour and the existing project structure over guessin
 - Do not compare dynamic server-rendered upstream routes with pre-generated Nift routes without qualification.
 - Final benchmark summary: Experiment D agent: 170 routes, 916 anchors, 209 signatures verified; Nift full render 0.107 s; warm publication 0.430 s; output 7.21 MB vs 14.91 MB faithful; negative controls 6/6; report https://lab.nift.dev/sites/fastf1-docs/.
 - Infrastructure: single shared Linode g8-dedicated-16-4 3.765 h, estimated $0.79 total; instance deleted and no campaign resources remain. Raw evidence: benchmarks/ and verification/.
+- Round two (Operation 1.80): direct Sphinx-to-Nift export (`scripts/sphinx_direct.py`, `scripts/nift_export.py`, `scripts/build_direct.sh`); warm complete ~6.0-6.4 s including Sphinx, Nift full 0.10 s, RST edit ~6.1-6.5 s, verification 170/170 with 0 migration fragments; evidence benchmarks/r2-fastf1*.json.
