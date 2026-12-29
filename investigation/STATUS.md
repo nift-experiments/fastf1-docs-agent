@@ -1,7 +1,7 @@
 # Migration status
 
-- Status: implementation, verification and local optimisation complete; formal Linode benchmarks and report publication in progress.
-- Variant: agent-optimised
-- Upstream: https://github.com/theOehrly/Fast-F1 @ `07d83bdc2676a75064da77ba6c3f185a9014fcbf`
-- Nift: v4.24.0
-- Next steps: freeze formal benchmark receipts, cross-check clean vs incremental outputs and publish evidence. Another agent can continue from `HANDOVER.md` and the campaign `operation-180` workspace.
+- Status: **complete** (implementation, verification, Linode benchmarks, report publication; 2026-12-29/30).
+- Upstream pinned; Nift v4.24.0 SHA-256 43f8c7767b05923360f1ea9abf7c6754eb75179188ad608fa379af79aa637b92.
+- Experiment D agent: 170 routes, 916 anchors, 209 signatures verified; Nift full render 0.107 s; warm publication 0.430 s; output 7.21 MB vs 14.91 MB faithful; negative controls 6/6; report https://lab.nift.dev/sites/fastf1-docs/.
+- Reproduce: see README.md, docs/BENCHMARKS.md and scripts/; verification reports are in verification/ and benchmarks/.
+- Infrastructure: shared Linode deleted; total estimated campaign compute $0.79.
