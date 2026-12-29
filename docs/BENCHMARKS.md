@@ -21,3 +21,9 @@ Linode g8-dedicated-16-4 (4 vCPU, 16 GiB, us-sea), Nift v4.24.0, same upstream/s
 - Verification: 170 routes, 916 anchors, 209 signatures, 0 issues; negative 6/6; axe 0; Lighthouse 100 accessibility.
 - Nift render 0.107 s and warm publication 0.430 s beat 1.80 s; complete build including Sphinx (~143 s) does not.
 - Infrastructure: shared campaign instance, $0.79 total compute.
+
+## Round three
+
+- Direct Sphinx export; warm complete no-change 6.52 s (Sphinx 6.48 s, Nift 0.01 s); RST edit 6.66 s; template edit 113 ms.
+- Accessibility defects fixed (theme/nav/search accessible names, summary labels, contrast, upstream theme shell unwrap); 30 inherited fragments corrected locally with manifest; axe-zero on all four sampled routes; verification passes 170/170 routes, 916 anchors, 209 signatures.
+- Evidence: benchmarks/r3-fastf1.json, verification/r3-verify-fastf1.json.

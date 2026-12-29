@@ -108,4 +108,11 @@ pre.literal-block,.doctest-block{background:var(--codebg)}
   .main{padding:12px 16px 40px}
   .doc-content h1{font-size:28px}
 }
+a[style*="#ff7f2a"],a[style*="#FF7F2A"]{color:var(--link)!important;border-color:var(--link)!important}
 @media print{.topbar,.sidebar,.toc,.prev-next,.footer,.search-dialog{display:none}.main{padding:0}.doc-content{max-width:none}}
+
+/* Round-three mobile overflow containment for wide documentation tables and code blocks */
+.doc-content{max-width:100%;min-width:0;overflow-x:auto}
+.doc-content table{display:block;max-width:100%;overflow-x:auto}
+.doc-content pre{max-width:100%;overflow-x:auto}
+.doc-content img{max-width:100%;height:auto}

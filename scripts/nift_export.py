@@ -36,6 +36,69 @@ ARTICLE_RE = re.compile(r'<article[^>]*class="[^"]*\bbd-article\b[^"]*"[^>]*>(.*
 TAG_RE = re.compile(r"<[^>]+>")
 ASSET_RE = re.compile(r'(?:src|href|data-src)="([^"]+)"')
 CSS_URL_RE = re.compile(r'url\((["\']?)([^)"\']+)\1\)')
+SUMMARY_RE = re.compile(r"<summary(?P<attrs>[^>]*)>(?P<inner>.*?)</summary>", re.S | re.I)
+HREF_RE = re.compile(r'(?P<prefix>\bhref=")(?P<url>[^"]*)(?P<suffix>")', re.I)
+
+FRAGMENT_ALIASES = {
+    "/api_reference/api_autogen/fastf1.ergast.interface.ErgastMultiResponse.html": {
+        "fastf1.ergast.ErgastMultiResponse": "fastf1.ergast.interface.ErgastMultiResponse",
+    },
+    "/api_reference/api_autogen/fastf1.ergast.interface.ErgastRawResponse.html": {
+        "fastf1.ergast.ErgastRawResponse": "fastf1.ergast.interface.ErgastRawResponse",
+    },
+    "/api_reference/api_autogen/fastf1.ergast.interface.ErgastResponseMixin.html": {
+        "fastf1.ergast.ErgastResponseMixin": "fastf1.ergast.interface.ErgastResponseMixin",
+        "fastf1.ergast.ErgastResponseMixin.get_next_result_page": "fastf1.ergast.interface.ErgastResponseMixin.get_next_result_page",
+        "fastf1.ergast.ErgastResponseMixin.get_prev_result_page": "fastf1.ergast.interface.ErgastResponseMixin.get_prev_result_page",
+    },
+    "/api_reference/api_autogen/fastf1.ergast.interface.ErgastResultFrame.html": {
+        "fastf1.ergast.ErgastResultFrame": "fastf1.ergast.interface.ErgastResultFrame",
+    },
+    "/api_reference/api_autogen/fastf1.ergast.interface.ErgastSimpleResponse.html": {
+        "fastf1.ergast.ErgastSimpleResponse": "fastf1.ergast.interface.ErgastSimpleResponse",
+    },
+    "/api_reference/api_autogen/fastf1.get_event.html": {
+        "fastf1.events.get_event": "fastf1.get_event",
+    },
+    "/api_reference/api_autogen/fastf1.get_event_schedule.html": {
+        "fastf1.events.get_event_schedule": "fastf1.get_event_schedule",
+    },
+    "/api_reference/api_autogen/fastf1.get_events_remaining.html": {
+        "fastf1.events.get_events_remaining": "fastf1.get_events_remaining",
+    },
+    "/api_reference/api_autogen/fastf1.get_session.html": {
+        "fastf1.events.get_session": "fastf1.get_session",
+    },
+    "/api_reference/api_autogen/fastf1.get_testing_event.html": {
+        "fastf1.events.get_testing_event": "fastf1.get_testing_event",
+    },
+    "/api_reference/api_autogen/fastf1.get_testing_session.html": {
+        "fastf1.events.get_testing_session": "fastf1.get_testing_session",
+    },
+    "/api_reference/legacy/f1_api.html": {
+        "fastf1._api.make_path": "fastf1.api.make_path",
+        "fastf1._api.timing_data": "fastf1.api.timing_data",
+        "fastf1._api.timing_app_data": "fastf1.api.timing_app_data",
+        "fastf1._api.car_data": "fastf1.api.car_data",
+        "fastf1._api.position_data": "fastf1.api.position_data",
+        "fastf1._api.track_status_data": "fastf1.api.track_status_data",
+        "fastf1._api.session_status_data": "fastf1.api.session_status_data",
+        "fastf1._api.race_control_messages": "fastf1.api.race_control_messages",
+        "fastf1._api.lap_count": "fastf1.api.lap_count",
+        "fastf1._api.driver_info": "fastf1.api.driver_info",
+        "fastf1._api.weather_data": "fastf1.api.weather_data",
+        "fastf1._api.fetch_page": "fastf1.api.fetch_page",
+        "fastf1._api.parse": "fastf1.api.parse",
+    },
+    "/api_reference/logging.html": {
+        "fastf1.LoggingManager": "fastf1.logger.LoggingManager",
+        "fastf1.LoggingManager.get_child": "fastf1.logger.LoggingManager.get_child",
+        "fastf1.LoggingManager.set_level": "fastf1.logger.LoggingManager.set_level",
+    },
+    "/contributing/contributing.html": {
+        "request-a-new-feature": "requesting-a-new-feature",
+    },
+}
 
 
 def _setup(app):
@@ -53,6 +116,46 @@ def setup(app):
 
 def _strip(s: str) -> str:
     return html.unescape(TAG_RE.sub("", s or "")).replace("¶", "").strip()
+
+
+def _extract_article(body: str) -> str:
+    m = ARTICLE_RE.search(body or "")
+    return m.group(1) if m else (body or "")
+
+
+def _ensure_summary_names(body: str) -> str:
+    def repl(m):
+        attrs, inner = m.group("attrs"), m.group("inner")
+        visible = html.unescape(TAG_RE.sub("", inner)).strip()
+        if visible or re.search(r"\baria-label(?:ledby)?\s*=", attrs, re.I):
+            return m.group(0)
+        return f'<summary{attrs} aria-label="Toggle details">{inner}</summary>'
+    return SUMMARY_RE.sub(repl, body)
+
+
+def _fix_fragment_links(body: str, rel: str) -> str:
+    if not body or "#" not in body:
+        return body
+
+    def repl(m):
+        raw = m.group("url")
+        if not raw or raw.startswith(("http://", "https://", "mailto:", "tel:", "javascript:", "data:")):
+            return m.group(0)
+        u = urlsplit(raw)
+        if not u.fragment:
+            return m.group(0)
+        target = urljoin(_route(rel), unquote(u.path)) if u.path else _route(rel)
+        target = target.split("#", 1)[0].split("?", 1)[0]
+        if target.endswith("/"):
+            target += "index.html"
+        aliases = FRAGMENT_ALIASES.get(target)
+        frag = unquote(u.fragment)
+        if not aliases or frag not in aliases:
+            return m.group(0)
+        base = raw.split("#", 1)[0]
+        return m.group("prefix") + base + "#" + aliases[frag] + m.group("suffix")
+
+    return HREF_RE.sub(repl, body)
 
 
 def _route(rel: str) -> str:
@@ -166,9 +269,12 @@ def _on_page(app, pagename, templatename, context, doctree):
     # genindex, py-modindex and search are generated pages; handle them at build-finished.
     if pagename in ("genindex", "py-modindex", "search"):
         return
-    body = context.get("body") or ""
+    body = _extract_article(context.get("body") or "")
     if not body:
         return
+    if st["mode"] == "agent":
+        body = _ensure_summary_names(body)
+    body = _fix_fragment_links(body, rel)
     title = _strip(context.get("title") or "") or _strip(pagename.rsplit("/", 1)[-1])
     route = _route(rel)
     section = _section(rel)
@@ -209,6 +315,9 @@ def _fallback_page(rel: str, html_dir: Path, mode: str):
         body = m.group(1) if m else ""
         hm = re.search(r"<h1[^>]*>(.*?)</h1>", body or raw, re.S)
         title = _strip(hm.group(1)) if hm else rel[:-5].rsplit("/", 1)[-1]
+    if mode == "agent":
+        body = _ensure_summary_names(body)
+    body = _fix_fragment_links(body, rel)
     route = _route(rel)
     section = _section(rel)
     headings = [_strip(m.group(1)) for m in re.finditer(r"<h[1-4][^>]*>(.*?)</h[1-4]>", body, re.S)]

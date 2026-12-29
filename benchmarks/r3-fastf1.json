@@ -1,0 +1,385 @@
+{
+  "campaign": "Operation 1.80 Round Three",
+  "experiment": "fastf1-docs",
+  "host": "Linode g8-dedicated-32-8 8 vCPU us-sea",
+  "nift": "4.24.0",
+  "upstream_commit": "07d83bdc2676a75064da77ba6c3f185a9014fcbf",
+  "faithful": {
+    "direct_warm": {
+      "cmd": [
+        "/opt/venvs/fastf1/bin/python",
+        "scripts/sphinx_direct.py",
+        "--source",
+        "/opt/bench/fastf1-upstream/docs",
+        "--outdir",
+        "/opt/bench/fastf1-upstream/docs/_build/html",
+        "--mode",
+        "faithful"
+      ],
+      "rc": 0,
+      "seconds": 6.089,
+      "stdout_tail": "NIFT_EXPORT {\"mode\": \"faithful\", \"pages\": 170, \"search_entries\": 170, \"assets_copied\": 8, \"changed\": {\"ctx\": 2, \"content\": 0, \"meta\": 0}, \"events\": 5, \"pages_extracted\": 170, \"pages_cached\": 0, \"seconds\": 0.308}\n{\"mode\": \"faithful\", \"seconds\": 5.166, \"outdir\": \"/opt/bench/fastf1-upstream/docs/_build/html\"}\n",
+      "stderr_tail": ""
+    },
+    "direct_first": {
+      "cmd": [
+        "/opt/venvs/fastf1/bin/python",
+        "scripts/sphinx_direct.py",
+        "--source",
+        "/opt/bench/fastf1-upstream/docs",
+        "--outdir",
+        "/opt/bench/fastf1-upstream/docs/_build/html",
+        "--mode",
+        "faithful"
+      ],
+      "rc": 0,
+      "seconds": 6.035,
+      "stdout_tail": "NIFT_EXPORT {\"mode\": \"faithful\", \"pages\": 170, \"search_entries\": 170, \"assets_copied\": 8, \"changed\": {\"ctx\": 2, \"content\": 0, \"meta\": 0}, \"events\": 5, \"pages_extracted\": 170, \"pages_cached\": 0, \"seconds\": 0.306}\n{\"mode\": \"faithful\", \"seconds\": 5.161, \"outdir\": \"/opt/bench/fastf1-upstream/docs/_build/html\"}\n",
+      "stderr_tail": ""
+    },
+    "complete_no_change": {
+      "seconds": 6.47,
+      "stages": [
+        {
+          "cmd": [
+            "/opt/venvs/fastf1/bin/python",
+            "scripts/sphinx_direct.py",
+            "--source",
+            "/opt/bench/fastf1-upstream/docs",
+            "--outdir",
+            "/opt/bench/fastf1-upstream/docs/_build/html",
+            "--mode",
+            "faithful"
+          ],
+          "rc": 0,
+          "seconds": 6.428,
+          "stdout_tail": "NIFT_EXPORT {\"mode\": \"faithful\", \"pages\": 170, \"search_entries\": 170, \"assets_copied\": 8, \"changed\": {\"ctx\": 2, \"content\": 0, \"meta\": 0}, \"events\": 5, \"pages_extracted\": 170, \"pages_cached\": 0, \"seconds\": 0.319}\n{\"mode\": \"faithful\", \"seconds\": 5.308, \"outdir\": \"/opt/bench/fastf1-upstream/docs/_build/html\"}\n",
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "/root/bin/nift-4.24.0",
+            "build"
+          ],
+          "rc": 0,
+          "seconds": 0.017,
+          "stdout_tail": "\u2713 170 tracked files are up to date\ntime taken: 0.014858 seconds\n",
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "/opt/venvs/fastf1/bin/python",
+            "scripts/build_search.py"
+          ],
+          "rc": 0,
+          "seconds": 0.025,
+          "stdout_tail": "{\"entries\": 170, \"bytes\": 222904, \"changed\": false, \"seconds\": 0.0034}\n",
+          "stderr_tail": ""
+        }
+      ]
+    },
+    "nift_noop": {
+      "cmd": [
+        "/root/bin/nift-4.24.0",
+        "build"
+      ],
+      "rc": 0,
+      "seconds": 0.015,
+      "stdout_tail": "\u2713 170 tracked files are up to date\ntime taken: 0.01248 seconds\n",
+      "stderr_tail": ""
+    },
+    "rst_edit": {
+      "seconds": 6.674,
+      "stages": [
+        {
+          "cmd": [
+            "/opt/venvs/fastf1/bin/python",
+            "scripts/sphinx_direct.py",
+            "--source",
+            "/opt/bench/fastf1-upstream/docs",
+            "--outdir",
+            "/opt/bench/fastf1-upstream/docs/_build/html",
+            "--mode",
+            "faithful"
+          ],
+          "rc": 0,
+          "seconds": 6.626,
+          "stdout_tail": "NIFT_EXPORT {\"mode\": \"faithful\", \"pages\": 170, \"search_entries\": 170, \"assets_copied\": 9, \"changed\": {\"ctx\": 3, \"content\": 0, \"meta\": 1}, \"events\": 7, \"pages_extracted\": 170, \"pages_cached\": 0, \"seconds\": 0.398}\n{\"mode\": \"faithful\", \"seconds\": 5.505, \"outdir\": \"/opt/bench/fastf1-upstream/docs/_build/html\"}\n",
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "/root/bin/nift-4.24.0",
+            "build"
+          ],
+          "rc": 0,
+          "seconds": 0.022,
+          "stdout_tail": "built getting_started/basics\n    \u21b3 dependency changed: generated/ctx/getting_started__basics.json\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.019882 seconds\n",
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "/opt/venvs/fastf1/bin/python",
+            "scripts/build_search.py"
+          ],
+          "rc": 0,
+          "seconds": 0.026,
+          "stdout_tail": "{\"entries\": 170, \"bytes\": 222911, \"changed\": true, \"seconds\": 0.0037}\n",
+          "stderr_tail": ""
+        }
+      ],
+      "marker_built": true
+    },
+    "rst_restore": {
+      "seconds": 6.651,
+      "stages": [
+        {
+          "cmd": [
+            "/opt/venvs/fastf1/bin/python",
+            "scripts/sphinx_direct.py",
+            "--source",
+            "/opt/bench/fastf1-upstream/docs",
+            "--outdir",
+            "/opt/bench/fastf1-upstream/docs/_build/html",
+            "--mode",
+            "faithful"
+          ],
+          "rc": 0,
+          "seconds": 6.603,
+          "stdout_tail": "NIFT_EXPORT {\"mode\": \"faithful\", \"pages\": 170, \"search_entries\": 170, \"assets_copied\": 9, \"changed\": {\"ctx\": 3, \"content\": 0, \"meta\": 1}, \"events\": 7, \"pages_extracted\": 170, \"pages_cached\": 0, \"seconds\": 0.397}\n{\"mode\": \"faithful\", \"seconds\": 5.484, \"outdir\": \"/opt/bench/fastf1-upstream/docs/_build/html\"}\n",
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "/root/bin/nift-4.24.0",
+            "build"
+          ],
+          "rc": 0,
+          "seconds": 0.02,
+          "stdout_tail": "built getting_started/basics\n    \u21b3 dependency changed: generated/ctx/getting_started__basics.json\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.017405 seconds\n",
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "/opt/venvs/fastf1/bin/python",
+            "scripts/build_search.py"
+          ],
+          "rc": 0,
+          "seconds": 0.028,
+          "stdout_tail": "{\"entries\": 170, \"bytes\": 222904, \"changed\": true, \"seconds\": 0.0038}\n",
+          "stderr_tail": ""
+        }
+      ]
+    },
+    "context_edit": {
+      "cmd": [
+        "/root/bin/nift-4.24.0",
+        "build"
+      ],
+      "rc": 0,
+      "seconds": 0.029,
+      "stdout_tail": "built api_reference/session\n    \u21b3 dependency changed: generated/ctx/api_reference__session.json\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.026849 seconds\n",
+      "stderr_tail": ""
+    },
+    "context_marker": true,
+    "template_edit": {
+      "cmd": [
+        "/root/bin/nift-4.24.0",
+        "build"
+      ],
+      "rc": 0,
+      "seconds": 0.121,
+      "stdout_tail": "rebuild causes:\n  \u21b3 dependency changed: templates/page.html \u2192 170 files\naffected files: 404, _modules/fastf1/_api, _modules/fastf1/core, _modules/fastf1/ergast/interface, _modules/fastf1/events  +165 more\n\ud83d\udce6 170 files rebuilt successfully\ntime taken: 0.118904 seconds\n",
+      "stderr_tail": ""
+    }
+  },
+  "agent": {
+    "direct_warm": {
+      "cmd": [
+        "/opt/venvs/fastf1/bin/python",
+        "scripts/sphinx_direct.py",
+        "--source",
+        "/opt/bench/fastf1-upstream/docs",
+        "--outdir",
+        "/opt/bench/fastf1-upstream/docs/_build/html",
+        "--mode",
+        "agent"
+      ],
+      "rc": 0,
+      "seconds": 6.452,
+      "stdout_tail": "NIFT_EXPORT {\"mode\": \"agent\", \"pages\": 170, \"search_entries\": 170, \"assets_copied\": 0, \"changed\": {\"ctx\": 2, \"content\": 0, \"meta\": 0}, \"events\": 5, \"pages_extracted\": 170, \"pages_cached\": 0, \"seconds\": 0.35}\n{\"mode\": \"agent\", \"seconds\": 5.341, \"outdir\": \"/opt/bench/fastf1-upstream/docs/_build/html\"}\n",
+      "stderr_tail": ""
+    },
+    "direct_first": {
+      "cmd": [
+        "/opt/venvs/fastf1/bin/python",
+        "scripts/sphinx_direct.py",
+        "--source",
+        "/opt/bench/fastf1-upstream/docs",
+        "--outdir",
+        "/opt/bench/fastf1-upstream/docs/_build/html",
+        "--mode",
+        "agent"
+      ],
+      "rc": 0,
+      "seconds": 11.912,
+      "stdout_tail": "NIFT_EXPORT {\"mode\": \"agent\", \"pages\": 170, \"search_entries\": 170, \"assets_copied\": 165, \"changed\": {\"ctx\": 2, \"content\": 0, \"meta\": 0}, \"events\": 155, \"pages_extracted\": 170, \"pages_cached\": 0, \"seconds\": 6.023}\n{\"mode\": \"agent\", \"seconds\": 10.913, \"outdir\": \"/opt/bench/fastf1-upstream/docs/_build/html\"}\n",
+      "stderr_tail": ""
+    },
+    "complete_no_change": {
+      "seconds": 6.519,
+      "stages": [
+        {
+          "cmd": [
+            "/opt/venvs/fastf1/bin/python",
+            "scripts/sphinx_direct.py",
+            "--source",
+            "/opt/bench/fastf1-upstream/docs",
+            "--outdir",
+            "/opt/bench/fastf1-upstream/docs/_build/html",
+            "--mode",
+            "agent"
+          ],
+          "rc": 0,
+          "seconds": 6.481,
+          "stdout_tail": "NIFT_EXPORT {\"mode\": \"agent\", \"pages\": 170, \"search_entries\": 170, \"assets_copied\": 0, \"changed\": {\"ctx\": 2, \"content\": 0, \"meta\": 0}, \"events\": 5, \"pages_extracted\": 170, \"pages_cached\": 0, \"seconds\": 0.353}\n{\"mode\": \"agent\", \"seconds\": 5.377, \"outdir\": \"/opt/bench/fastf1-upstream/docs/_build/html\"}\n",
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "/root/bin/nift-4.24.0",
+            "build"
+          ],
+          "rc": 0,
+          "seconds": 0.013,
+          "stdout_tail": "\u2713 170 tracked files are up to date\ntime taken: 0.010966 seconds\n",
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "/opt/venvs/fastf1/bin/python",
+            "scripts/build_search.py"
+          ],
+          "rc": 0,
+          "seconds": 0.025,
+          "stdout_tail": "{\"entries\": 170, \"bytes\": 145163, \"changed\": false, \"seconds\": 0.0017}\n",
+          "stderr_tail": ""
+        }
+      ]
+    },
+    "nift_noop": {
+      "cmd": [
+        "/root/bin/nift-4.24.0",
+        "build"
+      ],
+      "rc": 0,
+      "seconds": 0.013,
+      "stdout_tail": "\u2713 170 tracked files are up to date\ntime taken: 0.010686 seconds\n",
+      "stderr_tail": ""
+    },
+    "rst_edit": {
+      "seconds": 6.659,
+      "stages": [
+        {
+          "cmd": [
+            "/opt/venvs/fastf1/bin/python",
+            "scripts/sphinx_direct.py",
+            "--source",
+            "/opt/bench/fastf1-upstream/docs",
+            "--outdir",
+            "/opt/bench/fastf1-upstream/docs/_build/html",
+            "--mode",
+            "agent"
+          ],
+          "rc": 0,
+          "seconds": 6.614,
+          "stdout_tail": "NIFT_EXPORT {\"mode\": \"agent\", \"pages\": 170, \"search_entries\": 170, \"assets_copied\": 2, \"changed\": {\"ctx\": 3, \"content\": 0, \"meta\": 1}, \"events\": 7, \"pages_extracted\": 170, \"pages_cached\": 0, \"seconds\": 0.427}\n{\"mode\": \"agent\", \"seconds\": 5.504, \"outdir\": \"/opt/bench/fastf1-upstream/docs/_build/html\"}\n",
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "/root/bin/nift-4.24.0",
+            "build"
+          ],
+          "rc": 0,
+          "seconds": 0.02,
+          "stdout_tail": "built getting_started/basics\n    \u21b3 dependency changed: generated/ctx/getting_started__basics.json\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.016996 seconds\n",
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "/opt/venvs/fastf1/bin/python",
+            "scripts/build_search.py"
+          ],
+          "rc": 0,
+          "seconds": 0.025,
+          "stdout_tail": "{\"entries\": 170, \"bytes\": 145170, \"changed\": true, \"seconds\": 0.002}\n",
+          "stderr_tail": ""
+        }
+      ],
+      "marker_built": true
+    },
+    "rst_restore": {
+      "seconds": 6.634,
+      "stages": [
+        {
+          "cmd": [
+            "/opt/venvs/fastf1/bin/python",
+            "scripts/sphinx_direct.py",
+            "--source",
+            "/opt/bench/fastf1-upstream/docs",
+            "--outdir",
+            "/opt/bench/fastf1-upstream/docs/_build/html",
+            "--mode",
+            "agent"
+          ],
+          "rc": 0,
+          "seconds": 6.592,
+          "stdout_tail": "NIFT_EXPORT {\"mode\": \"agent\", \"pages\": 170, \"search_entries\": 170, \"assets_copied\": 2, \"changed\": {\"ctx\": 3, \"content\": 0, \"meta\": 1}, \"events\": 7, \"pages_extracted\": 170, \"pages_cached\": 0, \"seconds\": 0.428}\n{\"mode\": \"agent\", \"seconds\": 5.491, \"outdir\": \"/opt/bench/fastf1-upstream/docs/_build/html\"}\n",
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "/root/bin/nift-4.24.0",
+            "build"
+          ],
+          "rc": 0,
+          "seconds": 0.019,
+          "stdout_tail": "built getting_started/basics\n    \u21b3 dependency changed: generated/ctx/getting_started__basics.json\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.016333 seconds\n",
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "/opt/venvs/fastf1/bin/python",
+            "scripts/build_search.py"
+          ],
+          "rc": 0,
+          "seconds": 0.023,
+          "stdout_tail": "{\"entries\": 170, \"bytes\": 145163, \"changed\": true, \"seconds\": 0.002}\n",
+          "stderr_tail": ""
+        }
+      ]
+    },
+    "context_edit": {
+      "cmd": [
+        "/root/bin/nift-4.24.0",
+        "build"
+      ],
+      "rc": 0,
+      "seconds": 0.018,
+      "stdout_tail": "built api_reference/session\n    \u21b3 dependency changed: generated/ctx/api_reference__session.json\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.01548 seconds\n",
+      "stderr_tail": ""
+    },
+    "context_marker": true,
+    "template_edit": {
+      "cmd": [
+        "/root/bin/nift-4.24.0",
+        "build"
+      ],
+      "rc": 0,
+      "seconds": 0.113,
+      "stdout_tail": "rebuild causes:\n  \u21b3 dependency changed: templates/page.html \u2192 170 files\naffected files: 404, _modules/fastf1/_api, _modules/fastf1/core, _modules/fastf1/ergast/interface, _modules/fastf1/events  +165 more\n\ud83d\udce6 170 files rebuilt successfully\ntime taken: 0.110436 seconds\n",
+      "stderr_tail": ""
+    }
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "schema": "nift-upstream-link-defects-v1",
+  "upstream_commit": "07d83bdc2676a75064da77ba6c3f185a9014fcbf",
+  "provenance": {
+    "source": "Pinned upstream FastF1 Sphinx HTML build (same article DOM as scripts/verify.py)",
+    "detection": "verify.py missing-fragment check: internal href/source target#fragment where fragment is absent from target page ids"
+  },
+  "summary": {
+    "upstream_missing_fragment_references": 30,
+    "link_occurrences": 30,
+    "affected_source_pages": 5,
+    "corrected_in_output": 30,
+    "output_missing_fragment_references": 0,
+    "migration_introduced_missing_fragments": 0
+  },
+  "affected_source_pages": [
+    "/_modules/fastf1/_api.html",
+    "/_modules/fastf1/ergast/interface.html",
+    "/_modules/fastf1/events.html",
+    "/_modules/fastf1/logger.html",
+    "/contributing/index.html"
+  ],
+  "defects": [
+    {
+      "id": "UP-FRAG-001",
+      "target": "/api_reference/api_autogen/fastf1.ergast.interface.ErgastMultiResponse.html",
+      "fragment": "fastf1.ergast.ErgastMultiResponse",
+      "canonical_fragment": "fastf1.ergast.interface.ErgastMultiResponse",
+      "reason": "Viewcode [docs] backlink uses legacy short module path; target defines the canonical id with the fastf1.ergast.interface prefix.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/ergast/interface.html",
+          "raw_href": "../../../api_reference/api_autogen/fastf1.ergast.interface.ErgastMultiResponse.html#fastf1.ergast.ErgastMultiResponse",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-002",
+      "target": "/api_reference/api_autogen/fastf1.ergast.interface.ErgastRawResponse.html",
+      "fragment": "fastf1.ergast.ErgastRawResponse",
+      "canonical_fragment": "fastf1.ergast.interface.ErgastRawResponse",
+      "reason": "Viewcode [docs] backlink uses legacy short module path; target defines the canonical id with the fastf1.ergast.interface prefix.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/ergast/interface.html",
+          "raw_href": "../../../api_reference/api_autogen/fastf1.ergast.interface.ErgastRawResponse.html#fastf1.ergast.ErgastRawResponse",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-003",
+      "target": "/api_reference/api_autogen/fastf1.ergast.interface.ErgastResponseMixin.html",
+      "fragment": "fastf1.ergast.ErgastResponseMixin",
+      "canonical_fragment": "fastf1.ergast.interface.ErgastResponseMixin",
+      "reason": "Viewcode [docs] backlink uses legacy short module path; target defines the canonical id with the fastf1.ergast.interface prefix.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/ergast/interface.html",
+          "raw_href": "../../../api_reference/api_autogen/fastf1.ergast.interface.ErgastResponseMixin.html#fastf1.ergast.ErgastResponseMixin",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-004",
+      "target": "/api_reference/api_autogen/fastf1.ergast.interface.ErgastResponseMixin.html",
+      "fragment": "fastf1.ergast.ErgastResponseMixin.get_next_result_page",
+      "canonical_fragment": "fastf1.ergast.interface.ErgastResponseMixin.get_next_result_page",
+      "reason": "Viewcode [docs] backlink uses legacy short module path; target defines the canonical id with the fastf1.ergast.interface prefix.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/ergast/interface.html",
+          "raw_href": "../../../api_reference/api_autogen/fastf1.ergast.interface.ErgastResponseMixin.html#fastf1.ergast.ErgastResponseMixin.get_next_result_page",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-005",
+      "target": "/api_reference/api_autogen/fastf1.ergast.interface.ErgastResponseMixin.html",
+      "fragment": "fastf1.ergast.ErgastResponseMixin.get_prev_result_page",
+      "canonical_fragment": "fastf1.ergast.interface.ErgastResponseMixin.get_prev_result_page",
+      "reason": "Viewcode [docs] backlink uses legacy short module path; target defines the canonical id with the fastf1.ergast.interface prefix.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/ergast/interface.html",
+          "raw_href": "../../../api_reference/api_autogen/fastf1.ergast.interface.ErgastResponseMixin.html#fastf1.ergast.ErgastResponseMixin.get_prev_result_page",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-006",
+      "target": "/api_reference/api_autogen/fastf1.ergast.interface.ErgastResultFrame.html",
+      "fragment": "fastf1.ergast.ErgastResultFrame",
+      "canonical_fragment": "fastf1.ergast.interface.ErgastResultFrame",
+      "reason": "Viewcode [docs] backlink uses legacy short module path; target defines the canonical id with the fastf1.ergast.interface prefix.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/ergast/interface.html",
+          "raw_href": "../../../api_reference/api_autogen/fastf1.ergast.interface.ErgastResultFrame.html#fastf1.ergast.ErgastResultFrame",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-007",
+      "target": "/api_reference/api_autogen/fastf1.ergast.interface.ErgastSimpleResponse.html",
+      "fragment": "fastf1.ergast.ErgastSimpleResponse",
+      "canonical_fragment": "fastf1.ergast.interface.ErgastSimpleResponse",
+      "reason": "Viewcode [docs] backlink uses legacy short module path; target defines the canonical id with the fastf1.ergast.interface prefix.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/ergast/interface.html",
+          "raw_href": "../../../api_reference/api_autogen/fastf1.ergast.interface.ErgastSimpleResponse.html#fastf1.ergast.ErgastSimpleResponse",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-008",
+      "target": "/api_reference/api_autogen/fastf1.get_event.html",
+      "fragment": "fastf1.events.get_event",
+      "canonical_fragment": "fastf1.get_event",
+      "reason": "Viewcode [docs] backlink uses old fastf1.events module-qualified anchor; target exposes the public fastf1.* id on the same page.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/events.html",
+          "raw_href": "../../api_reference/api_autogen/fastf1.get_event.html#fastf1.events.get_event",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-009",
+      "target": "/api_reference/api_autogen/fastf1.get_event_schedule.html",
+      "fragment": "fastf1.events.get_event_schedule",
+      "canonical_fragment": "fastf1.get_event_schedule",
+      "reason": "Viewcode [docs] backlink uses old fastf1.events module-qualified anchor; target exposes the public fastf1.* id on the same page.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/events.html",
+          "raw_href": "../../api_reference/api_autogen/fastf1.get_event_schedule.html#fastf1.events.get_event_schedule",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-010",
+      "target": "/api_reference/api_autogen/fastf1.get_events_remaining.html",
+      "fragment": "fastf1.events.get_events_remaining",
+      "canonical_fragment": "fastf1.get_events_remaining",
+      "reason": "Viewcode [docs] backlink uses old fastf1.events module-qualified anchor; target exposes the public fastf1.* id on the same page.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/events.html",
+          "raw_href": "../../api_reference/api_autogen/fastf1.get_events_remaining.html#fastf1.events.get_events_remaining",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-011",
+      "target": "/api_reference/api_autogen/fastf1.get_session.html",
+      "fragment": "fastf1.events.get_session",
+      "canonical_fragment": "fastf1.get_session",
+      "reason": "Viewcode [docs] backlink uses old fastf1.events module-qualified anchor; target exposes the public fastf1.* id on the same page.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/events.html",
+          "raw_href": "../../api_reference/api_autogen/fastf1.get_session.html#fastf1.events.get_session",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-012",
+      "target": "/api_reference/api_autogen/fastf1.get_testing_event.html",
+      "fragment": "fastf1.events.get_testing_event",
+      "canonical_fragment": "fastf1.get_testing_event",
+      "reason": "Viewcode [docs] backlink uses old fastf1.events module-qualified anchor; target exposes the public fastf1.* id on the same page.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/events.html",
+          "raw_href": "../../api_reference/api_autogen/fastf1.get_testing_event.html#fastf1.events.get_testing_event",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-013",
+      "target": "/api_reference/api_autogen/fastf1.get_testing_session.html",
+      "fragment": "fastf1.events.get_testing_session",
+      "canonical_fragment": "fastf1.get_testing_session",
+      "reason": "Viewcode [docs] backlink uses old fastf1.events module-qualified anchor; target exposes the public fastf1.* id on the same page.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/events.html",
+          "raw_href": "../../api_reference/api_autogen/fastf1.get_testing_session.html#fastf1.events.get_testing_session",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-014",
+      "target": "/api_reference/legacy/f1_api.html",
+      "fragment": "fastf1._api.car_data",
+      "canonical_fragment": "fastf1.api.car_data",
+      "reason": "Viewcode [docs] backlink uses private fastf1._api prefix; target documents the legacy API under the canonical fastf1.api ids.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/_api.html",
+          "raw_href": "../../api_reference/legacy/f1_api.html#fastf1._api.car_data",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-015",
+      "target": "/api_reference/legacy/f1_api.html",
+      "fragment": "fastf1._api.driver_info",
+      "canonical_fragment": "fastf1.api.driver_info",
+      "reason": "Viewcode [docs] backlink uses private fastf1._api prefix; target documents the legacy API under the canonical fastf1.api ids.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/_api.html",
+          "raw_href": "../../api_reference/legacy/f1_api.html#fastf1._api.driver_info",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-016",
+      "target": "/api_reference/legacy/f1_api.html",
+      "fragment": "fastf1._api.fetch_page",
+      "canonical_fragment": "fastf1.api.fetch_page",
+      "reason": "Viewcode [docs] backlink uses private fastf1._api prefix; target documents the legacy API under the canonical fastf1.api ids.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/_api.html",
+          "raw_href": "../../api_reference/legacy/f1_api.html#fastf1._api.fetch_page",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-017",
+      "target": "/api_reference/legacy/f1_api.html",
+      "fragment": "fastf1._api.lap_count",
+      "canonical_fragment": "fastf1.api.lap_count",
+      "reason": "Viewcode [docs] backlink uses private fastf1._api prefix; target documents the legacy API under the canonical fastf1.api ids.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/_api.html",
+          "raw_href": "../../api_reference/legacy/f1_api.html#fastf1._api.lap_count",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-018",
+      "target": "/api_reference/legacy/f1_api.html",
+      "fragment": "fastf1._api.make_path",
+      "canonical_fragment": "fastf1.api.make_path",
+      "reason": "Viewcode [docs] backlink uses private fastf1._api prefix; target documents the legacy API under the canonical fastf1.api ids.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/_api.html",
+          "raw_href": "../../api_reference/legacy/f1_api.html#fastf1._api.make_path",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-019",
+      "target": "/api_reference/legacy/f1_api.html",
+      "fragment": "fastf1._api.parse",
+      "canonical_fragment": "fastf1.api.parse",
+      "reason": "Viewcode [docs] backlink uses private fastf1._api prefix; target documents the legacy API under the canonical fastf1.api ids.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/_api.html",
+          "raw_href": "../../api_reference/legacy/f1_api.html#fastf1._api.parse",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-020",
+      "target": "/api_reference/legacy/f1_api.html",
+      "fragment": "fastf1._api.position_data",
+      "canonical_fragment": "fastf1.api.position_data",
+      "reason": "Viewcode [docs] backlink uses private fastf1._api prefix; target documents the legacy API under the canonical fastf1.api ids.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/_api.html",
+          "raw_href": "../../api_reference/legacy/f1_api.html#fastf1._api.position_data",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-021",
+      "target": "/api_reference/legacy/f1_api.html",
+      "fragment": "fastf1._api.race_control_messages",
+      "canonical_fragment": "fastf1.api.race_control_messages",
+      "reason": "Viewcode [docs] backlink uses private fastf1._api prefix; target documents the legacy API under the canonical fastf1.api ids.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/_api.html",
+          "raw_href": "../../api_reference/legacy/f1_api.html#fastf1._api.race_control_messages",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-022",
+      "target": "/api_reference/legacy/f1_api.html",
+      "fragment": "fastf1._api.session_status_data",
+      "canonical_fragment": "fastf1.api.session_status_data",
+      "reason": "Viewcode [docs] backlink uses private fastf1._api prefix; target documents the legacy API under the canonical fastf1.api ids.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/_api.html",
+          "raw_href": "../../api_reference/legacy/f1_api.html#fastf1._api.session_status_data",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-023",
+      "target": "/api_reference/legacy/f1_api.html",
+      "fragment": "fastf1._api.timing_app_data",
+      "canonical_fragment": "fastf1.api.timing_app_data",
+      "reason": "Viewcode [docs] backlink uses private fastf1._api prefix; target documents the legacy API under the canonical fastf1.api ids.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/_api.html",
+          "raw_href": "../../api_reference/legacy/f1_api.html#fastf1._api.timing_app_data",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-024",
+      "target": "/api_reference/legacy/f1_api.html",
+      "fragment": "fastf1._api.timing_data",
+      "canonical_fragment": "fastf1.api.timing_data",
+      "reason": "Viewcode [docs] backlink uses private fastf1._api prefix; target documents the legacy API under the canonical fastf1.api ids.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/_api.html",
+          "raw_href": "../../api_reference/legacy/f1_api.html#fastf1._api.timing_data",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-025",
+      "target": "/api_reference/legacy/f1_api.html",
+      "fragment": "fastf1._api.track_status_data",
+      "canonical_fragment": "fastf1.api.track_status_data",
+      "reason": "Viewcode [docs] backlink uses private fastf1._api prefix; target documents the legacy API under the canonical fastf1.api ids.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/_api.html",
+          "raw_href": "../../api_reference/legacy/f1_api.html#fastf1._api.track_status_data",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-026",
+      "target": "/api_reference/legacy/f1_api.html",
+      "fragment": "fastf1._api.weather_data",
+      "canonical_fragment": "fastf1.api.weather_data",
+      "reason": "Viewcode [docs] backlink uses private fastf1._api prefix; target documents the legacy API under the canonical fastf1.api ids.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/_api.html",
+          "raw_href": "../../api_reference/legacy/f1_api.html#fastf1._api.weather_data",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-027",
+      "target": "/api_reference/logging.html",
+      "fragment": "fastf1.LoggingManager",
+      "canonical_fragment": "fastf1.logger.LoggingManager",
+      "reason": "Viewcode [docs] backlink uses fastf1.LoggingManager; target defines the canonical fastf1.logger.LoggingManager id.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/logger.html",
+          "raw_href": "../../api_reference/logging.html#fastf1.LoggingManager",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-028",
+      "target": "/api_reference/logging.html",
+      "fragment": "fastf1.LoggingManager.get_child",
+      "canonical_fragment": "fastf1.logger.LoggingManager.get_child",
+      "reason": "Viewcode [docs] backlink uses fastf1.LoggingManager; target defines the canonical fastf1.logger.LoggingManager id.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/logger.html",
+          "raw_href": "../../api_reference/logging.html#fastf1.LoggingManager.get_child",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-029",
+      "target": "/api_reference/logging.html",
+      "fragment": "fastf1.LoggingManager.set_level",
+      "canonical_fragment": "fastf1.logger.LoggingManager.set_level",
+      "reason": "Viewcode [docs] backlink uses fastf1.LoggingManager; target defines the canonical fastf1.logger.LoggingManager id.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/_modules/fastf1/logger.html",
+          "raw_href": "../../api_reference/logging.html#fastf1.LoggingManager.set_level",
+          "tag": "a",
+          "class": "viewcode-back",
+          "text": "[docs]"
+        }
+      ]
+    },
+    {
+      "id": "UP-FRAG-030",
+      "target": "/contributing/contributing.html",
+      "fragment": "request-a-new-feature",
+      "canonical_fragment": "requesting-a-new-feature",
+      "reason": "In-page link uses the old #request-a-new-feature slug; the target heading id is #requesting-a-new-feature.",
+      "status": "corrected-locally",
+      "occurrences": [
+        {
+          "source": "/contributing/index.html",
+          "raw_href": "contributing.html#request-a-new-feature",
+          "tag": "a",
+          "class": null,
+          "text": "Request a feature"
+        }
+      ]
+    }
+  ]
+}
